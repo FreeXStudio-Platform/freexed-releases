@@ -1,0 +1,24 @@
+Safety and responsibility
+
+Choose files you trust
+You choose the files FreeXed processes and decide whether to open or install them afterward. Verify their source, publisher, authenticity and suitability for your Mac. A familiar name, icon, checksum from an untrusted source, signature or successful FreeXed result is not a safety guarantee. Keep suitable backups. If you cannot establish trust, do not remove quarantine or run the file.
+
+Understand the change
+FreeXed removes the download quarantine attribute only from the selected supported items. This can reduce first-open protection and make harmful software easier to run. FreeXed does not automatically launch or install the selected software, disable global macOS protections, scan for every threat, or certify that a download is safe, legal, complete or compatible.
+
+Broken does not mean harmless
+A damaged, incomplete, outdated or modified file may be harmlessly broken, or it may be harmful or tampered with. FreeXed cannot determine intent. Its diagnostic findings are limited observations, not proof of the exact reason for an earlier Apple warning. Removing quarantine cannot restore missing code, repair signatures, supply dependencies, change the required processor or macOS version, or make every app runnable. An inconclusive check is not a pass. Do not disregard a malware warning.
+
+Risks belong in your decision
+Third-party files can cause malware infection, unauthorized access, privacy compromise, theft or loss of information, data corruption, financial loss, interruption of work, or damage to software or devices. You are responsible for your file selection, trust decisions and subsequent use. FreeXstudio does not control the source, publisher, content, legality or behavior of the files you choose.
+
+Warranty and liability limits
+To the extent permitted by applicable law, FreeXstudio provides FreeXed as is and as available, without warranties of merchantability, fitness for a particular purpose, non-infringement, safety, compatibility or uninterrupted operation. To that same extent, FreeXstudio disclaims liability for loss or harm arising from third-party files you select, their processing with FreeXed, or your subsequent opening, installation or use of them, including the risks described above. No successful result is a promise of safe execution or an endorsement of a download.
+
+Independent from Apple
+FreeXed is an independent FreeXstudio utility. It is not published, sponsored, approved or endorsed by Apple. Developer ID signing or Apple notarization of FreeXed concerns FreeXed itself; it does not endorse or certify the third-party files you select. Apple's products, services and responsibilities remain governed by Apple's own terms and applicable law; FreeXstudio cannot waive Apple's legal responsibilities on its behalf.
+
+Your legal rights remain
+Nothing in this notice excludes or limits liability that applicable law does not allow to be excluded or limited, removes non-waivable consumer rights, or changes Apple's own terms. This notice is not a guarantee that any disclaimer is enforceable in every place or circumstance.
+
+Questions or a security report: admin@freexstudio.com

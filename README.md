@@ -97,3 +97,5 @@ Discussions reach the people who build the app.
 ## Terms
 
 Use of the app is covered by the notices at https://freexstudio.com/legal.
+
+For the current beta, read the [privacy notice](PRIVACY.md), [in-app safety acknowledgment](USER_ACKNOWLEDGMENT.txt), [release changes](CHANGELOG.md) and [license information](LICENSE.md).
