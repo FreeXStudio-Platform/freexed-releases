@@ -13,6 +13,13 @@ Do not open a public issue or Discussion for a security problem.
 
 If you cannot use GitHub, write to admin@freexstudio.com with "Security" in the subject.
 
+## Rewards
+
+Accepted private reports can earn special rewards under the [Bug Hunter and Contributor Rewards
+terms](REWARDS.md). Send the wallet address you want to use by email to admin@freexstudio.com, never
+in a public place. FreeXStudio never asks for private keys, seed phrases, passwords or fees.
+Good-faith testing that follows those terms is authorized.
+
 ## What happens next
 
 We reply in the advisory, keep you updated while we work on a fix, and, if you agree, credit you

@@ -85,14 +85,19 @@ use the network. You cannot prove from a binary alone that it has no hidden beha
 need that level of assurance, wait for an independent security review or for a notarised
 release, and tell us in Discussions; it helps us decide what to do next.
 
-## Help make it better
+## Help make it better, earn rewards
+
+We welcome testers, bug hunters and developers. Accepted bug reports, security reports and fixes earn special FreeXStudio rewards, and donors receive special supporter rewards. To be considered, report privately to **Admin@freexstudio.com** (or a private security advisory for security problems) and put the wallet address you want to use only in that private email. Never post wallet addresses or security details publicly. Rewards are discretionary: read the [Bug Hunter and Contributor Rewards terms](REWARDS.md).
+
+Not yet verified for beta.8: the FRX It Finder Quick Action across macOS versions, and runtime on Intel Macs and macOS 13. Reports from those setups are especially welcome.
 
 - **Bugs:** open an issue with the bug form. Include your macOS version and Mac model.
 - **Features:** open an issue with the feature form, or start a Discussion.
 - **Security:** never in a public issue. Use the private report described in [SECURITY.md](SECURITY.md).
 
-Pull requests are not accepted here, because this repository has no source code. Issues and
-Discussions reach the people who build the app.
+Pull requests are not accepted here, because this repository has no source code. Send fixes and
+patches privately to Admin@freexstudio.com; the contribution terms in [REWARDS.md](REWARDS.md) apply.
+Issues and Discussions reach the people who build the app.
 
 ## Terms
 
