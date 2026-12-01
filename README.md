@@ -21,19 +21,23 @@ blocks personal build details, and signs an attestation for it.
 
 | | |
 |---|---|
-| Version | 2.0.0-beta.8 (beta) |
+| Version | 2.0.0-beta.9 (build 20009) |
 | Platform | macOS 13 or later, Intel and Apple silicon (universal) |
 | Signature | Ad-hoc. No Apple Developer ID, not notarised |
-| Built | GitHub-hosted macOS runner, by the private repository's release workflow, after 42 SwiftPM and 45 Xcode tests |
+| Built | GitHub-hosted macOS runner, by the private repository's release workflow, after 46 SwiftPM and 49 Xcode tests |
 
 The file name says `unnotarized` on purpose. Because it is not notarised, macOS shows a
 warning the first time you open it. Read [How to verify a build](#how-to-verify-a-build)
 before you approve it.
 
+### Using FRX It
+
+Move the complete app to Applications, open FreeXed Settings → General, and enable FRX It. In Finder, select a trusted download, right-click, then choose **Quick Actions → FRX It**. If the action is missing, choose **Customize** in that menu and enable FRX It. **Report a Bug** in Settings or an error dialog opens an email draft you can review. [Release changes](CHANGELOG.md).
+
 ## How to verify a build
 
 Download the files from the release into one folder, then run these commands in Terminal from
-that folder. Replace `VERSION` with the release version, for example `2.0.0-beta.8`.
+that folder. Replace `VERSION` with the release version, for example `2.0.0-beta.9`.
 
 **1. The checksum matches.** Every line must end in `OK`.
 
@@ -89,7 +93,7 @@ release, and tell us in Discussions; it helps us decide what to do next.
 
 We welcome testers, bug hunters and developers. Accepted bug reports, security reports and fixes earn special FreeXStudio rewards, and donors receive special supporter rewards. To be considered, report privately to **Admin@freexstudio.com** (or a private security advisory for security problems) and put the wallet address you want to use only in that private email. Never post wallet addresses or security details publicly. Rewards are discretionary: read the [Bug Hunter and Contributor Rewards terms](REWARDS.md).
 
-Not yet verified for beta.8: the FRX It Finder Quick Action across macOS versions, and runtime on Intel Macs and macOS 13. Reports from those setups are especially welcome.
+Finder → Quick Actions → FRX It was tested on a disposable ZIP on Apple silicon with macOS 27.2.1. We welcome runtime reports from Intel Macs and macOS 13.
 
 - **Bugs:** open an issue with the bug form. Include your macOS version and Mac model.
 - **Features:** open an issue with the feature form, or start a Discussion.

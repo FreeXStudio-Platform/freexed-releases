@@ -32,7 +32,7 @@ Only the latest release receives security fixes.
 ## Scope
 
 In scope: the app and its FreeXedWorker helper published in this repository's releases, the
-FRX It Finder Quick Action it installs, and how it removes the quarantine flag from files you
+bundled FRX It Finder Quick Action, and how it removes the quarantine flag from files you
 choose (see [NETWORK.md](NETWORK.md) for what it touches).
 
 Out of scope: problems that need an attacker who already controls your macOS user account,

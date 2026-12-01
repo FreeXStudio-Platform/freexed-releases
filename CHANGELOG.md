@@ -1,5 +1,12 @@
 # FreeXed release changes
 
+## 2.0.0-beta.9 · December 1, 2026
+
+- FRX It runs from Finder’s Quick Actions menu through a native extension bundled with FreeXed. Moving the app no longer leaves a shell workflow pointing at a missing worker. Upgrading retires the original launcher.
+- Settings and error dialogs offer **Report a Bug**. Review the support email draft with the app version, macOS version, processing stage, counts and error details before sending.
+- Verified on an Apple silicon Mac running macOS 27.2.1. Selecting a disposable ZIP in Finder removed quarantine while preserving its checksum, contents and a separate file attribute.
+- This universal Mac download is ad-hoc signed and unnotarized. The release includes SHA-256 checksums, a CycloneDX SBOM and build provenance.
+
 ## 2.0.0-beta.8
 
 - November 1, 2026. Fixed a file-picker failure when macOS updates access metadata between review and processing. The app continues to check the selected file’s identity and content modification time. Added a regression test for preservation of unrelated metadata.
